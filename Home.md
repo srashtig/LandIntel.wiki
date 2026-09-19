@@ -1,10 +1,10 @@
-Welcome to the LandIntel wiki!
+LandIntel Sample Data (screenshots and reports) can be found at: https://github.com/srashtig/landintel-sample/tree/main
 
 
-Screenshots 
+Landing page: 
 
+<img width="1459" height="710" alt="landing_page_new_site" src="https://github.com/user-attachments/assets/9fb49e3c-e3bc-4a97-bec3-9cc1dd7e3f64" />
 
-<img width="1381" height="693" alt="Screenshot 2026-09-19 at 9 34 58 PM" src="https://github.com/user-attachments/assets/2bb518f9-fd1f-423b-b8ac-ed056dcd429b" />
 
 Budasa - View Analysis
 <img width="1119" height="610" alt="Screenshot 2026-09-19 at 9 34 06 PM" src="https://github.com/user-attachments/assets/85033d60-b1e9-4e59-8ff8-22935f543772" />
